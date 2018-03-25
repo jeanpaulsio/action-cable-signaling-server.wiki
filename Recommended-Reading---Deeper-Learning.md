@@ -1,4 +1,4 @@
-- (What Is WebRTC and How Does It Work?: Alex Castrounis)[https://www.innoarchitech.com/what-is-webrtc-and-how-does-it-work/]
-- (Getting Started with WebRTC: Sam Dutton)[https://www.innoarchitech.com/what-is-webrtc-and-how-does-it-work/]
-- (Real time communication with WebRTC: Google Developers)[https://codelabs.developers.google.com/codelabs/webrtc-web/#0]
-- (WebRTC: High Performance Browser Networking, O'Reilly)[https://hpbn.co/webrtc/]
+- [What Is WebRTC and How Does It Work?: Alex Castrounis](https://www.innoarchitech.com/what-is-webrtc-and-how-does-it-work/)
+- [Getting Started with WebRTC: Sam Dutton](https://www.innoarchitech.com/what-is-webrtc-and-how-does-it-work/)
+- [Real time communication with WebRTC: Google Developers](https://codelabs.developers.google.com/codelabs/webrtc-web/#0)
+- [WebRTC: High Performance Browser Networking, O'Reilly](https://hpbn.co/webrtc/)
